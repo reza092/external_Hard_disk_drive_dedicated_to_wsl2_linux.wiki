@@ -13,6 +13,8 @@ DeviceID           Caption                                 Partitions Size      
 # make the target disk dedicated to windows (previously formatted in .ext4 file system)
 >wsl --mount \\.\PHYSICALDRIVE2 --bare
 # this will make the physical drive 2 available in wsl linux system, format in .ext4 file system and mount
+# Then follow the steps here and comeback to complete the next steps
+https://github.com/reza092/external_Hard_disk_drive_dedicated_to_wsl2_linux/wiki/Create_and_format_exFAT_partition_from_Linux
 # mount the disk in a directory (/e)
 >sudo mkdir /mnt/e
 >sudo lsblk
