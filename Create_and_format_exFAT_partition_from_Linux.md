@@ -1,3 +1,6 @@
+# Frist start here
+* https://github.com/reza092/external_Hard_disk_drive_dedicated_to_wsl2_linux/wiki
+
 # lsblk command to find out which drive your usb stick
 >lsblk
 
