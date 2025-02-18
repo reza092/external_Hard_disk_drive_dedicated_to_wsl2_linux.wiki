@@ -37,5 +37,5 @@ fsck from util-linux 2.39.3
 # target disk is /dev/sdc1
 > sudo mount -t ext4 /dev/sdc1 /mnt/e
 
-# give write permission
->sudo chmod 777 /mnt/e
+# give write permission, g(group)=u(user owner) -R for recursive
+>ssudo chmod -R g=u /mnt/e/
